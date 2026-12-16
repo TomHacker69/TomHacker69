@@ -47,9 +47,9 @@
     </td>
     <td>
       <img
-        src="https://github-readme-stats-q2ek.vercel.app/api?username=TomHacker69&show_icons=true&theme=dark&bg_color=181824&title_color=10B981&text_color=FFFFFF&icon_color=10B981&hide_border=true"
-        width="420"
-      />
+  src="https://github-readme-stats.vercel.app/api?username=TomHacker69&show_icons=true&theme=dark&bg_color=181824&title_color=10B981&text_color=FFFFFF&icon_color=10B981&hide_border=true"
+  width="420"
+/>
     </td>
   </tr>
 </table>
@@ -57,11 +57,15 @@
 
 ### Contribution Graph
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100vw">
+
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TomHacker69&radius=16&theme=redical&area=true&order=5" height="300" alt="activity-graph graph"  />
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=TomHacker69&bg_color=0d1117&color=10B981&line=10B981&point=FFFFFF&area=true&hide_border=true"
+    width="100%"
+    alt="GitHub Contribution Graph"
+  />
 </div>
 <br>
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100vw">
 
 ###  GSSoC 2026 Achievements 
 
